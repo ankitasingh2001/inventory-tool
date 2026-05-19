@@ -154,62 +154,66 @@ $current_page = basename($_SERVER['PHP_SELF']);
 
     <div class="sidebar-divider"></div> <!-- ADD THIS LINE -->
 
+    <a href="/index.php"
+       class="<?php echo ($current_page=='index.php') ? 'active' : ''; ?>">
+       <i class="fa-solid fa-home"></i>  Dashboard
+    </a>
 
-    <a href="/inventory_tools/tools/sku_generator.php"
+    <a href="/tools/sku_generator.php"
        class="<?php echo ($current_page=='sku_generator.php') ? 'active' : ''; ?>">
        <i class="fa-solid fa-barcode"></i>  SKU Generator
     </a>
 
-    <a href="/inventory_tools/tools/purchase_order.php"
+    <a href="/tools/purchase_order.php"
        class="<?php echo ($current_page=='purchase_order.php') ? 'active' : ''; ?>">
        <i class="fa-solid fa-file-invoice"></i>  Purchase Order
     </a>
 
-    <a href="/inventory_tools/tools/reorder_point.php"
+    <a href="/tools/reorder_point.php"
        class="<?php echo ($current_page=='reorder_point.php') ? 'active' : ''; ?>">
        <i class="fa-solid fa-rotate"></i>  Reorder Point
     </a>
 
-    <a href="/inventory_tools/tools/economic_order.php"
+    <a href="/tools/economic_order.php"
        class="<?php echo ($current_page=='economic_order.php') ? 'active' : ''; ?>">
        <i class="fa-solid fa-calculator"></i>  EOQ Calculator
     </a>
 
-    <a href="/inventory_tools/tools/break_even.php"
+    <a href="/tools/break_even.php"
        class="<?php echo ($current_page=='break_even.php') ? 'active' : ''; ?>">
        <i class="fa-solid fa-chart-line"></i>  Break-even
     </a>
 
-    <a href="/inventory_tools/tools/average_calculator.php"
+    <a href="/tools/average_calculator.php"
        class="<?php echo ($current_page=='average_calculator.php') ? 'active' : ''; ?>">
        <i class="fa-solid fa-chart-simple"></i> Average Calculator
     </a>
     
-    <a href="/inventory_tools/tools/barcode_generator.php"
+    <a href="/tools/barcode_generator.php"
    class="<?php echo ($current_page=='barcode_generator.php') ? 'active' : ''; ?>">
    <i class="fa-solid fa-qrcode"></i> Barcode Generator
 
 </a>
 
- <a href="/inventory_tools/tools/inventory_turnover.php"
+ <a href="/tools/inventory_turnover.php"
    class="<?php echo ($current_page=='inventory_turnover.php') ? 'active' : ''; ?>">
    <i class="fa-solid fa-arrows-rotate"></i> Inventory Turnover
 
 </a>
  
-<a href="/inventory_tools/tools/wholsesale_price_calculator.php"
+<a href="/tools/wholsesale_price_calculator.php"
    class="<?php echo ($current_page=='wholsesale_price_calculator.php') ? 'active' : ''; ?>">
   <i class="fa-solid fa-tags"></i> Wholesale Price Calculator
 
 </a>
 
-<a href="/inventory_tools/tools/shipping_label_generator.php"
+<a href="/tools/shipping_label_generator.php"
    class="<?php echo ($current_page=='shipping_label_generator.php') ? 'active' : ''; ?>">
   <i class="fa-solid fa-truck-fast"></i> Shipping Label Generator
 
 </a>
 
-<a href="/inventory_tools/tools/packing_slip_generator.php"
+<a href="/tools/packing_slip_generator.php"
    class="<?php echo ($current_page=='packing_slip_generator.php') ? 'active' : ''; ?>">
 <i class="fa-solid fa-box"></i> Packing Slip Generator
 

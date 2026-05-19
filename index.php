@@ -371,7 +371,7 @@
 <div class="tools-grid">
 
     <!-- Reorder Point -->
-    <a class="tool-card" href="/inventory_tools/tools/reorder_point.php">
+    <a class="tool-card" href="/tools/reorder_point.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #f7971e, #ffd200);">
                 <i class="fa-solid fa-rotate"></i>
@@ -386,7 +386,7 @@
     </a>
 
     <!-- EOQ Calculator -->
-    <a class="tool-card" href="/inventory_tools/tools/economic_order.php">
+    <a class="tool-card" href="/tools/economic_order.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #667eea, #764ba2);">
                 <i class="fa-solid fa-chart-pie"></i>
@@ -401,7 +401,7 @@
     </a>
 
     <!-- Break-even -->
-    <a class="tool-card" href="/inventory_tools/tools/break_even.php">
+    <a class="tool-card" href="/tools/break_even.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #e53935, #ff6f61);">
                 <i class="fa-solid fa-chart-line"></i>
@@ -416,7 +416,7 @@
     </a>
 
     <!-- Average Inventory -->
-    <a class="tool-card" href="/inventory_tools/tools/average_calculator.php">
+    <a class="tool-card" href="/tools/average_calculator.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
                 <i class="fa-solid fa-chart-simple"></i>
@@ -431,7 +431,7 @@
     </a>
 
     <!-- Inventory Turnover -->
-    <a class="tool-card" href="/inventory_tools/tools/inventory_turnover.php">
+    <a class="tool-card" href="/tools/inventory_turnover.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #fc5c7d, #6a82fb);">
                 <i class="fa-solid fa-arrows-rotate"></i>
@@ -446,7 +446,7 @@
     </a>
 
     <!-- Wholesale Price -->
-    <a class="tool-card" href="/inventory_tools/tools/wholsesale_price_calculator.php">
+    <a class="tool-card" href="/tools/wholsesale_price_calculator.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #0575e6, #021b79);">
                 <i class="fa-solid fa-tags"></i>
@@ -468,7 +468,7 @@
 <div class="tools-grid">
 
     <!-- SKU Generator -->
-    <a class="tool-card" href="/inventory_tools/tools/sku_generator.php">
+    <a class="tool-card" href="/tools/sku_generator.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
                 <i class="fa-solid fa-barcode"></i>
@@ -483,7 +483,7 @@
     </a>
 
     <!-- Barcode Generator -->
-    <a class="tool-card" href="/inventory_tools/tools/barcode_generator.php">
+    <a class="tool-card" href="/tools/barcode_generator.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #ff9a9e, #fecfef);">
                 <i class="fa-solid fa-qrcode"></i>
@@ -498,7 +498,7 @@
     </a>
 
     <!-- Shipping Label Generator -->
-    <a class="tool-card" href="/inventory_tools/tools/shipping_label_generator.php">
+    <a class="tool-card" href="/tools/shipping_label_generator.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
                 <i class="fa-solid fa-truck-fast"></i>
@@ -520,7 +520,7 @@
 <div class="tools-grid" style="grid-template-columns: repeat(2, 1fr);">
 
     <!-- Purchase Order -->
-    <a class="tool-card" href="/inventory_tools/tools/purchase_order.php">
+    <a class="tool-card" href="/tools/purchase_order.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
                 <i class="fa-solid fa-file-invoice"></i>
@@ -535,7 +535,7 @@
     </a>
 
     <!-- Packing Slip -->
-    <a class="tool-card" href="/inventory_tools/tools/packing_slip_generator.php">
+    <a class="tool-card" href="/tools/packing_slip_generator.php">
         <div class="tool-card-header">
             <div class="tool-card-icon" style="background: linear-gradient(135deg, #ffecd2, #fcb69f);">
                 <i class="fa-solid fa-box"></i>
